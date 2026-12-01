@@ -1,3 +1,7 @@
+## 0.6.0 - 2026-12-01
+### Changed
+- Migrated from `package:flutter/material.dart` to `package:material_ui` (Flutter 3.50 deprecates the old import). **Breaking:** requires Flutter 3.47+ / Dart 3.13+, and the host app must also use `material_ui`, since its `Theme` is a separate class from the SDK one.
+
 ## 0.5.0 - 2023-06-13
 ### Changed
 - change minSDK version to 2.17

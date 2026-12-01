@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:json_view/src/widgets/json_view.dart';
 
 import 'json_color_scheme.dart';

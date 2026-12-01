@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' hide ListTile;
+import 'package:material_ui/material_ui.dart' hide ListTile;
 import 'package:json_view/src/widgets/json_config.dart';
 import 'package:json_view/src/widgets/string_tile.dart';
 
